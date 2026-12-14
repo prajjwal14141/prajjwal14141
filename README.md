@@ -1,79 +1,77 @@
-# 👋 Hello, World! I'm **Prajjwal Shukla**  
-### 🌥️ Cloud Engineer | 💡 Web Developer | 🌟 Tech Enthusiast  
+# Hey, I'm Prajjwal Shukla 👋
 
-Welcome to my GitHub space—a hub for innovation, creativity, and code. I’m **Prajjwal Shukla**, a **Cloud Engineer** at **VIT Bhopal**, combining expertise in **cloud computing** with a strong foundation in **web development** and **Machine Learning** to deliver impactful solutions that transform ideas into reality.  
+### Software Engineer · Backend Systems · AI/ML Engineering
 
----
+I like building things that work beyond the happy path — from backend services and distributed workflows to intelligent applications.
 
-### 🚀 **About Me**  
-- 💻 **Versatile Developer**: Adept at creating **scalable cloud solutions** and **intuitive web applications**.  
-- 🌐 **Passions**:  
-  - Architecting cloud-native systems with **AWS**, **Azure**, and **GCP**.  
-  - Designing modern, responsive, and animated web applications.  
-  - Exploring the intersections of **AI**, **Blockchain**, and **Web 3.0**.  
-- 📖 **Currently Learning**: Advanced Full-Stack Development, Cloud Security, and Blockchain Solutions.  
+Currently pursuing Computer Science at **VIT Bhopal** and joining **Honeywell** as a Software Engineering Intern.
+
+I enjoy working across the software stack, understanding how systems interact, and turning complex ideas into practical implementations.
 
 ---
 
-### 🛠️ **Skills & Expertise**  
-#### **Web Development**  
-- Front-End:  
-  ![HTML](https://img.shields.io/badge/HTML-%23E34F26.svg?style=flat&logo=html5&logoColor=white)  
-  ![CSS](https://img.shields.io/badge/CSS-%231572B6.svg?style=flat&logo=css3&logoColor=white)  
-  ![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=flat&logo=javascript&logoColor=black)  
-  ![React](https://img.shields.io/badge/React-%2361DAFB.svg?style=flat&logo=react&logoColor=black)  
-  - UI/UX with **Tailwind CSS**, **Bootstrap**, and custom animations.  
+### ⚡ What I'm into
 
-- Back-End:  
-  ![Node.js](https://img.shields.io/badge/Node.js-%23339933.svg?style=flat&logo=node.js&logoColor=white)  
-  ![Express.js](https://img.shields.io/badge/Express.js-%23000000.svg?style=flat&logo=express&logoColor=white)  
+- **Backend Engineering** — API design, service architecture, databases and system design.
+- **AI & LLM Systems** — Agentic workflows, LangGraph, orchestration and document intelligence.
+- **Applied Machine Learning** — Feature engineering, predictive models and data-driven applications.
+- **Infrastructure & Deployment** — Docker, cloud platforms and deploying applications beyond local environments.
 
-- Database:  
-  ![MongoDB](https://img.shields.io/badge/MongoDB-%2347A248.svg?style=flat&logo=mongodb&logoColor=white)  
-  ![SQL](https://img.shields.io/badge/SQL-%2300758F.svg?style=flat&logo=postgresql&logoColor=white)  
+### 🧪 Selected Builds
 
-#### **Cloud Platforms**  
-- Proficient in building cloud infrastructures with:  
-  ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white)  
-  ![Azure](https://img.shields.io/badge/Azure-%230072C6.svg?style=flat&logo=microsoft-azure&logoColor=white)  
+**01. AgentFlow** — Visual AI Orchestration  
+A node-based workflow builder for document intelligence, using React Flow and LangGraph. Designed to process large documents through coordinated AI workflows, including 80+ page reports.
 
-#### **Other Tools**  
-  `Docker` | `Kubernetes` | `Git` | `Figma` | `VS Code`  
+`Next.js` `Express` `LangGraph` `Groq` `React Flow`
 
----
+**02. SafeLink-AI** — Intelligent URL Security  
+An ML-powered phishing detection application using URL feature engineering and Logistic Regression, trained on 1M+ URLs with 98.47% reported accuracy.
 
-### 🌟 **My Projects**  
-#### 1️⃣ [**Viloir**](https://viloir.web.app/index.html)  
-- 🎥 A **random video chat platform** exclusively for **college students**.  
-- 🌟 **Tech Stack**: Vanilla.js, Firebase, WebRTC,etc.
-- -->**Link**: https://viloir.web.app/index.html 
+`Python` `Scikit-learn` `Pandas` `Flask` `Firebase`
 
-#### 2️⃣ [**Dynamic Portfolio Website**](#)  
-- 🌐 A modern portfolio showcasing projects and skills.  
-- 🌟 **Features**: Dark theme, animations, and responsiveness.  
-- 🔧 **Tech Stack**: React.js, Tailwind CSS, Node.js.  
+**03. AuraControl** — Industrial Predictive Intelligence  
+An industrial monitoring system combining simulated machine telemetry, historical data analysis and predictive quality monitoring. Includes an operator-in-the-loop workflow for reviewing AI-generated setpoint recommendations.
 
-#### 3️⃣ [**Credit Card Fraud Detection**](#)  
-- 🔒 AI-powered solution for real-time fraud detection.  
-- 🌟 **Tools**: Python, TensorFlow, Flask.  
+[Explore the repository →](https://github.com/prajjwal14141/paper-grade-change)
 
-#### 4️⃣ [**E-Commerce Website**](#)  
-- 🛍️ Fully functional e-commerce platform with cart, checkout, and payment integration.  
-- 🌟 **Tech Stack**: React.js, Redux, Node.js, MongoDB, Stripe API.  
+`Node.js` `MongoDB` `Python` `FastAPI` `Scikit-learn` `React`
 
 ---
 
-### 📬 **Let’s Connect!**  
-- 💌 **Email**: prajjwal.shukla44@gmail.com  
-- 🌐 **LinkedIn**:https://www.linkedin.com/in/prajjwal-shukla-05b4a228b/ 
+### 🛠️ Tech Stack
+
+**Languages**
+
+`C++` `Python` `JavaScript` `SQL`
+
+**Backend & Frontend**
+
+`Node.js` `Express.js` `FastAPI` `React` `Next.js` `Tailwind CSS`
+
+**AI / ML**
+
+`LangGraph` `Scikit-learn` `Pandas` `NumPy`
+
+**Databases**
+
+`MongoDB` `PostgreSQL` `Firebase`
+
+**Cloud & Developer Tools**
+
+`AWS` `Docker` `Kubernetes` `Git` `GitHub` `Render` `Vercel`
 
 ---
 
-### 📊 **GitHub Stats**  
-![Prajjwal's GitHub Stats](https://github-readme-stats.vercel.app/api?username=PrajjwalShukla&show_icons=true&theme=radical)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=PrajjwalShukla&layout=compact&theme=radical)  
+### 📡 Beyond the Code
+
+- Interested in distributed systems, software architecture and emerging AI technologies.
+- Regularly working on Data Structures & Algorithms.
+- Always curious about how things work under the hood.
+
+### 🤝 Let's Connect
+
+[LinkedIn](https://www.linkedin.com/in/prajjwal-shukla-05b4a228b/) · [GitHub](https://github.com/prajjwal14141) · [Email](mailto:prajjwal.shukla14141@gmail.com)
 
 ---
 
-### 🌟 **Quote I Live By**  
-> "The future belongs to those who believe in the beauty of their dreams."  
+<sub>Building, breaking, debugging, learning. Repeat. 🚀</sub>
